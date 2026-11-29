@@ -1,12 +1,11 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29 18:10",
+ "generated": "2026-11-29 18:19",
  "warnings": [],
  "folder": "https://drive.google.com/drive/folders/1EdzttRSiE5hVc3osTNHmSXZYUSrVPxRb",
- "doc": "https://docs.google.com/document/d/1ZRd8MSgLkI7WzZDlSzvmUZRG7Y1rn4n8bIFL0YTq1x4/edit",
+ "doc": "https://docs.google.com/document/d/1O7-hYrwiplk9T-SG1YDnaupiYIjaWL1NVrSXYLSNm0k/edit",
  "files": {
-  "香源": "https://drive.google.com/file/d/1jxz1tSWcQ8jj5WQAQVjjC6hJs6D9ufuU/view",
-  "亿达行": "https://drive.google.com/file/d/1CUANfBWFdXX_8Bmx53MJSJdAvSx4wpxa/view"
+  "香源": "https://drive.google.com/file/d/15JqzU-MDMWk2pm-5CN08MHupwADwMwh0/view"
  },
  "notes": [
   "SD 王老吉凉茶 310ml×24 盘点填了 6，像是按包数填的，已按 6÷24 = 0.2 箱计算，请员工以后按箱填",
@@ -20,10 +19,10 @@
   "BT 黑糖流心糕 300g×20 盘点填了 5，像是按包数填的，已按 5÷20 = 0.2 箱计算，请员工以后按箱填",
   "BT 猪肉白菜水饺 400g×25 盘点填了 8，像是按包数填的，已按 8÷25 = 0.3 箱计算，请员工以后按箱填",
   "BT 王老吉凉茶 310ml×24 盘点填了 10.5，像是按包数填的，已按 10.5÷24 = 0.4 箱计算，请员工以后按箱填",
-  "香源 SD：预测只需 4 箱，起送 5 箱，已用最常用的物料补到 5 箱",
-  "香源 BT：预测只需 1 箱，起送 5 箱，已用最常用的物料补到 5 箱",
-  "亿达行 SD：补到每样最多够用 6 周也只有 £13，不够起送 £800，需要加别的货或问供应商能否送",
-  "亿达行 BC：补到每样最多够用 6 周也只有 £59，不够起送 £800，需要加别的货或问供应商能否送"
+  "香源 BC：预测只需 1 箱，起送 5 箱，已用最常用的物料补到 5 箱",
+  "香源 BT：预测只需 2 箱，起送 5 箱，已用最常用的物料补到 5 箱",
+  "亿达行 SD：不满起送 £800（只够 £13），本周不开",
+  "亿达行 BC：不满起送 £800（只够 £59），本周不开"
  ],
  "unfilled": {
   "SD": [
