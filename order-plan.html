@@ -129,7 +129,7 @@ async function load() {
     (meta.folder ? `<a class="chip" href="${esc(meta.folder)}" target="_blank">${I('file', 14)}Folder 文件夹</a>` : '') +
     (meta.doc ? `<a class="chip" href="${esc(meta.doc)}" target="_blank">${I('list', 14)}Doc 文档</a>` : '');
   document.getElementById('warn').innerHTML = (meta.warnings || []).map(w => `<div class="warn">${esc(w)}</div>`).join('') +
-    ((meta.notes || []).length ? `<div class="notes"><b>Notes · 提醒</b>${meta.notes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : '');
+    '';
   document.getElementById('foot').innerHTML = footer.map(esc).join('<br>');
 
   const list = document.getElementById('list');
