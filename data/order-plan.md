@@ -2,24 +2,29 @@
 
 每段直接复制发给对应供应商。香源、亿达行另附 Excel。
 
-## 香源 FreshAsia — 7 项 （附 Excel / Excel attached）
+## 香源 FreshAsia — 14 项 （附 Excel / Excel attached）
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 CA02519 · Shoreditch · delivery 送货 Wed 02 Dec
+- Frozen Lotus Root Slices 350g×20 / 冷冻藕片 350g×20 × 2 Case 箱
+- Frozen Tofu 300g×20 / 香源冻豆腐 300g×20 × 1 Case 箱
 - Fuzhou Fish Balls 200g×30 / 丸将福州鱼丸 200g×30 × 2 Case 箱
-- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 3 Case 箱
-- Orleans Chicken Skewers 240g×20 / 骨肉相连 240g×20 × 1 Case 箱
+- HANSS Rice Cake Strips 300g×40 / 年糕条 300g×40 × 1 Case 箱
+- HDL Seasoned Basa Fillet 1kg×10 / 调味巴沙鱼片 1kg×10 × 2 Case 箱
+- Hot Pot Noodles 100g×27 / 香源火锅面 100g×27 × 2 Case 箱
+- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 2 Case 箱
+- Orleans Chicken Skewers 240g×20 / 骨肉相连 240g×20 × 2 Case 箱
 
 CA02524 · Battersea · delivery 送货 Wed 02 Dec
+- Chiba Tofu 310g×24 / 千页豆腐 310g×24 × 1 Case 箱
 - Frozen Lotus Root Slices 350g×20 / 冷冻藕片 350g×20 × 2 Case 箱
-- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 3 Case 箱
-
-CA02526 · Brent Cross · delivery 送货 Wed 02 Dec
-- Frozen Lotus Root Slices 350g×20 / 冷冻藕片 350g×20 × 1 Case 箱
-- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 4 Case 箱
+- Frozen Tofu 300g×20 / 香源冻豆腐 300g×20 × 1 Case 箱
+- Hot Pot Noodles 100g×27 / 香源火锅面 100g×27 × 1 Case 箱
+- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 1 Case 箱
+- Orleans Chicken Skewers 240g×20 / 骨肉相连 240g×20 × 1 Case 箱
 
 ```
 
@@ -123,7 +128,7 @@ NW2 7JR · Brent Cross · delivery 送货 Tue 01 Dec
 
 ```
 
-## Deliveroo 包材 Deliveroo — 2 项 
+## Deliveroo 包材 Deliveroo — 3 项 
 _前一天13:00前下单_
 
 ```
@@ -131,10 +136,13 @@ Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 Shoreditch · delivery 送货 Tue 01 Dec
-- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 3 Case 箱
+- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 7 Case 箱
+
+Battersea · delivery 送货 Tue 01 Dec
+- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 1 Case 箱
 
 Brent Cross · delivery 送货 Tue 01 Dec
-- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 2 Case 箱
+- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 3 Case 箱
 
 ```
 
