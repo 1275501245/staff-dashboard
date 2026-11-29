@@ -1,11 +1,25 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29 16:44",
-  "warnings": [],
-  "folder": "https://drive.google.com/drive/folders/1EdzttRSiE5hVc3osTNHmSXZYUSrVPxRb",
-  "doc": "https://docs.google.com/document/d/1Whh1f8djbJZulBPAyf3JaZJgbauVVP5PuCaRipniH8Y/edit",
-  "files": {
-    "香源": "https://drive.google.com/file/d/1ttjAVgqSOZoOD4NY0PZj7Ko_hBg-YKiu/view",
-    "亿达行": "https://drive.google.com/file/d/1cF17KaddTCMZwTiH4fHlNSW7CpZ5qf-J/view"
-  }
+ "date": "2026-11-29",
+ "generated": "2026-11-29 17:27",
+ "warnings": [],
+ "folder": "https://drive.google.com/drive/folders/1EdzttRSiE5hVc3osTNHmSXZYUSrVPxRb",
+ "doc": "https://docs.google.com/document/d/1k2unE7YyNSEZ6P15KOzWcHJfb8G2EUnU4o_0AuoI0Qg/edit",
+ "files": {
+  "香源": "https://drive.google.com/file/d/1rKB9YENnqdHhi81lXUgGW4xOkkNnhZe4/view",
+  "亿达行": "https://drive.google.com/file/d/14o9_dNZYPS71vLytwEbCyK3q3SE9qumm/view"
+ },
+ "notes": [
+  "BC 鱼泉魔芋丝 380g×20 盘点填了 10.5，像是按包数填的，已按 10.5÷20 = 0.5 箱计算，请员工以后按箱填",
+  "BT 丸将爆浆牛丸 200g×30 盘点填了 60，像是按包数填的，已按 60÷30 = 2.0 箱计算，请员工以后按箱填",
+  "BT 牛油火锅底料 480g×24 盘点填了 29，像是按包数填的，已按 29÷24 = 1.2 箱计算，请员工以后按箱填",
+  "BT 丸将福州鱼丸 200g×30 盘点填了 55，像是按包数填的，已按 55÷30 = 1.8 箱计算，请员工以后按箱填",
+  "BT 火锅年糕 450g×20 盘点填了 10，像是按包数填的，已按 10÷20 = 0.5 箱计算，请员工以后按箱填",
+  "BT 猪肉白菜水饺 400g×25 盘点填了 8，像是按包数填的，已按 8÷25 = 0.3 箱计算，请员工以后按箱填",
+  "BT 时鲜码头虾滑 150g×40 盘点填了 25，像是按包数填的，已按 25÷40 = 0.6 箱计算，请员工以后按箱填",
+  "香源 BC：预测只需 2 箱，起送 5 箱，已用最常用的物料补到 5 箱",
+  "香源 BT：预测只需 1 箱，起送 5 箱，已用最常用的物料补到 5 箱",
+  "亿达行 SD：补到每样最多够用 6 周也只有 £250，不够起送 £800，需要加别的货或问供应商能否送",
+  "亿达行 BC：补到每样最多够用 6 周也只有 £80，不够起送 £800，需要加别的货或问供应商能否送",
+  "亿达行 BT：补到每样最多够用 6 周也只有 £59，不够起送 £800，需要加别的货或问供应商能否送"
+ ]
 }

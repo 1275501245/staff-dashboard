@@ -45,6 +45,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI'
 .btn.sec { background: var(--red-soft); color: var(--red); }
 .btn.ok { background: #E8F5EE; color: var(--ok); }
 .foot { font-size: 12px; color: var(--muted); text-align: center; margin-top: 14px; line-height: 1.5; }
+.notes { background: #fff; border-radius: 14px; padding: 10px 12px; margin-top: 10px; font-size: 12px; line-height: 1.55; color: var(--ink); box-shadow: 0 1px 6px rgba(42,26,22,.05); }
+.notes b { display: block; font-size: 12px; color: var(--red); margin-bottom: 4px; }
+.notes div { padding-left: 10px; text-indent: -10px; }
 .empty { text-align: center; color: var(--muted); font-size: 13px; padding: 40px 0; }
 .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 13px; padding: 9px 16px; border-radius: 20px; opacity: 0; transition: opacity .2s; pointer-events: none; }
 .toast.on { opacity: 1; }
@@ -122,7 +125,8 @@ async function load() {
   document.getElementById('links').innerHTML =
     (meta.folder ? `<a class="chip" href="${esc(meta.folder)}" target="_blank">${I('file', 14)}Folder 文件夹</a>` : '') +
     (meta.doc ? `<a class="chip" href="${esc(meta.doc)}" target="_blank">${I('list', 14)}Doc 文档</a>` : '');
-  document.getElementById('warn').innerHTML = (meta.warnings || []).map(w => `<div class="warn">${esc(w)}</div>`).join('');
+  document.getElementById('warn').innerHTML = (meta.warnings || []).map(w => `<div class="warn">${esc(w)}</div>`).join('') +
+    ((meta.notes || []).length ? `<div class="notes"><b>Notes · 提醒</b>${meta.notes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : '');
   document.getElementById('foot').innerHTML = footer.map(esc).join('<br>');
 
   const list = document.getElementById('list');

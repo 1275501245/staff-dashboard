@@ -1,20 +1,47 @@
 # 供应商开货单 Supplier Orders · Sun 29 Nov 2026
 
+> 提醒 BC 鱼泉魔芋丝 380g×20 盘点填了 10.5，像是按包数填的，已按 10.5÷20 = 0.5 箱计算，请员工以后按箱填
+> 提醒 BT 丸将爆浆牛丸 200g×30 盘点填了 60，像是按包数填的，已按 60÷30 = 2.0 箱计算，请员工以后按箱填
+> 提醒 BT 牛油火锅底料 480g×24 盘点填了 29，像是按包数填的，已按 29÷24 = 1.2 箱计算，请员工以后按箱填
+> 提醒 BT 丸将福州鱼丸 200g×30 盘点填了 55，像是按包数填的，已按 55÷30 = 1.8 箱计算，请员工以后按箱填
+> 提醒 BT 火锅年糕 450g×20 盘点填了 10，像是按包数填的，已按 10÷20 = 0.5 箱计算，请员工以后按箱填
+> 提醒 BT 猪肉白菜水饺 400g×25 盘点填了 8，像是按包数填的，已按 8÷25 = 0.3 箱计算，请员工以后按箱填
+> 提醒 BT 时鲜码头虾滑 150g×40 盘点填了 25，像是按包数填的，已按 25÷40 = 0.6 箱计算，请员工以后按箱填
+> 提醒 香源 BC：预测只需 2 箱，起送 5 箱，已用最常用的物料补到 5 箱
+> 提醒 香源 BT：预测只需 1 箱，起送 5 箱，已用最常用的物料补到 5 箱
+> 提醒 亿达行 SD：补到每样最多够用 6 周也只有 £250，不够起送 £800，需要加别的货或问供应商能否送
+> 提醒 亿达行 BC：补到每样最多够用 6 周也只有 £80，不够起送 £800，需要加别的货或问供应商能否送
+> 提醒 亿达行 BT：补到每样最多够用 6 周也只有 £59，不够起送 £800，需要加别的货或问供应商能否送
+
 每段直接复制发给对应供应商。香源、亿达行另附 Excel。
 
-## 香源 FreshAsia — 2 项 （附 Excel / Excel attached）
+## 香源 FreshAsia — 12 项 （附 Excel / Excel attached）
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 CA02519 · Shoreditch · delivery 送货 Wed 02 Dec
-- Fuzhou Fish Balls 200g×30 / 丸将福州鱼丸 200g×30 × 3 Case 箱
+- Frozen Lotus Root Slices 350g×20 / 冷冻藕片 350g×20 × 1 Case 箱
+- Frozen Tofu 300g×20 / 香源冻豆腐 300g×20 × 2 Case 箱
+- Fuzhou Fish Balls 200g×30 / 丸将福州鱼丸 200g×30 × 4 Case 箱
+- Hot Pot Rice Cakes 450g×20 / 火锅年糕 450g×20 × 1 Case 箱
+- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 4 Case 箱
+
+CA02524 · Battersea · delivery 送货 Wed 02 Dec
+- Fuzhou Fish Balls 200g×30 / 丸将福州鱼丸 200g×30 × 1 Case 箱
+- Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 3 Case 箱
+- Orleans Chicken Skewers 240g×20 / 骨肉相连 240g×20 × 1 Case 箱
+
+CA02526 · Brent Cross · delivery 送货 Wed 02 Dec
+- Frozen Lotus Root Slices 350g×20 / 冷冻藕片 350g×20 × 1 Case 箱
+- Frozen Tofu 300g×20 / 香源冻豆腐 300g×20 × 1 Case 箱
+- Fuzhou Fish Balls 200g×30 / 丸将福州鱼丸 200g×30 × 1 Case 箱
 - Juicy Beef Balls 200g×30 / 丸将爆浆牛丸 200g×30 × 2 Case 箱
 
 ```
 
-## 亿达行 Interlink Direct — 2 项 （附 Excel / Excel attached）
+## 亿达行 Interlink Direct — 5 项 （附 Excel / Excel attached）
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -22,20 +49,25 @@ Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 
 Station 2 (CLD0524) · Shoreditch · delivery 送货 Wed 02 Dec
 - Genki Forest Peach Sparkling Water 330ml×24 / 元气森林白桃气泡水 330ml×24 × 1 Case 箱
+- PA Crab Sticks 250g×40 / PA 蟹肉棒 250g×40 × 4 Case 箱
+
+Station 6 · Battersea · delivery 送货 Wed 02 Dec
+- PA Crab Sticks 250g×40 / PA 蟹肉棒 250g×40 × 1 Case 箱
 
 Station 5 (CLD0527) · Brent Cross · delivery 送货 Wed 02 Dec
+- Jianshu Sweet Potato Noodles 140g×80 / 剑蜀苕皮 140g×80 × 1 Case 箱
 - PA Crab Sticks 250g×40 / PA 蟹肉棒 250g×40 × 1 Case 箱
 
 ```
 
-## 好品 Hoping China — 7 项
+## 好品 Hoping China — 7 项 
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 Station 2 · Shoreditch · delivery 送货 Mon 30 Nov
-- Bean Sprouts 4kg / 绿豆芽 4kg × 10 Case 箱
+- Bean Sprouts 4kg / 绿豆芽 4kg × 11 Case 箱
 - Chinese Cabbage / 大白菜 × 8 Case 箱
 
 Station 6 · Battersea · delivery 送货 Mon 30 Nov
@@ -49,20 +81,25 @@ Station 5 · Brent Cross · delivery 送货 Tue 01 Dec
 
 ```
 
-## 熊猫 HPASIA — 7 项
+## 熊猫 HPASIA — 12 项 
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 ID576 · Shoreditch · delivery 送货 Tue 01 Dec
+- Dingding Golden Suancai Fish ×30 / 叮叮金汤酸菜鱼 ×30 × 1 Case 箱
 - Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 4 Case 箱
 - Jasmine Rice 20kg / 香米 20kg × 2 Bag 袋
+- Master Kong Iced Black Tea 500ml×15 / 康师傅冰红茶 500ml×15 × 1 Case 箱
 - Potato 20kg / 土豆 20kg × 2 Bag 袋
+- Suntory Oolong Tea Sugar Free 500ml×15 / 三得利无糖乌龙茶 500ml×15 × 1 Case 箱
 
 ID572 · Battersea · delivery 送货 Tue 01 Dec
-- Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 1 Case 箱
+- Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 2 Case 箱
+- Master Kong Iced Black Tea 500ml×15 / 康师傅冰红茶 500ml×15 × 1 Case 箱
 - Potato 20kg / 土豆 20kg × 1 Bag 袋
+- Suntory Oolong Tea Sugar Free 500ml×15 / 三得利无糖乌龙茶 500ml×15 × 1 Case 箱
 
 ID573 · Brent Cross · delivery 送货 Tue 01 Dec
 - Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 2 Case 箱
@@ -70,7 +107,7 @@ ID573 · Brent Cross · delivery 送货 Tue 01 Dec
 
 ```
 
-## 好食 Celeplate — 3 项
+## 好食 Celeplate — 3 项 
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -87,9 +124,8 @@ Station 5 · Brent Cross · delivery 送货 Wed 02 Dec
 
 ```
 
-## 鲜锋 Top Oriental Ltd — 2 项
-
-*周一17:00前下单*
+## 鲜锋 Top Oriental Ltd — 2 项 
+_周一17:00前下单_
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -103,9 +139,8 @@ Station 5 (CA00450) · Brent Cross · delivery 送货 Tue 01 Dec
 
 ```
 
-## Hozan — 3 项
-
-*前一天11:00前下单*
+## Hozan — 3 项 
+_前一天11:00前下单_
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -120,9 +155,8 @@ NW2 7JR · Brent Cross · delivery 送货 Tue 01 Dec
 
 ```
 
-## Deliveroo 包材 Deliveroo — 2 项
-
-*前一天13:00前下单*
+## Deliveroo 包材 Deliveroo — 3 项 
+_前一天13:00前下单_
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -131,11 +165,13 @@ Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 Shoreditch · delivery 送货 Tue 01 Dec
 - Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 3 Case 箱
 
+Battersea · delivery 送货 Tue 01 Dec
+- Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 1 Case 箱
+
 Brent Cross · delivery 送货 Tue 01 Dec
 - Kraft Paper Bags ×250 / 牛皮纸手提袋 ×250 × 1 Case 箱
 
 ```
 
 ---
-
-不在本单 Not in this order: 门店 Piccadilly（周五开） 5 项；总仓 Distribution Centre（周五开） 1 项
+不在本单 Not in this order: 总仓 Distribution Centre（周五开） 5 项；门店 Piccadilly（周五开） 5 项；寿记（下单日 Thu，不在周日单） 3 项
