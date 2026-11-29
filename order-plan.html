@@ -129,7 +129,6 @@ async function load() {
     (meta.folder ? `<a class="chip" href="${esc(meta.folder)}" target="_blank">${I('file', 14)}Folder 文件夹</a>` : '') +
     (meta.doc ? `<a class="chip" href="${esc(meta.doc)}" target="_blank">${I('list', 14)}Doc 文档</a>` : '');
   document.getElementById('warn').innerHTML = (meta.warnings || []).map(w => `<div class="warn">${esc(w)}</div>`).join('') +
-    (Object.keys(meta.unfilled || {}).length ? `<div class="unf"><b>Check first · 先核实：盘点没填的物料（已按缺货开）</b>${Object.entries(meta.unfilled).map(([k, v]) => `<div class="s">${esc(k)} · ${v.length}</div><div>${v.map(esc).join('、')}</div>`).join('')}</div>` : '') +
     ((meta.notes || []).length ? `<div class="notes"><b>Notes · 提醒</b>${meta.notes.map(n => `<div>· ${esc(n)}</div>`).join('')}</div>` : '');
   document.getElementById('foot').innerHTML = footer.map(esc).join('<br>');
 
