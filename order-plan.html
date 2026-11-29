@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#D7261E">
+<meta name="robots" content="noindex, nofollow">
+<title>Order Plan — Haidilao</title>
+<style>
+:root { --red:#D7261E; --red-deep:#A8150F; --red-soft:#FDECEA; --cream:#FBF6F0; --ink:#2A1A16; --muted:#9A8580; --ok:#2E8B57; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif; background: var(--cream); color: var(--ink); min-height: 100vh; padding-bottom: 40px; }
+.hero { background: linear-gradient(150deg, #E8342B 0%, var(--red) 50%, var(--red-deep) 100%); color: #fff; padding: 16px 16px 40px; border-radius: 0 0 24px 24px; }
+.hero-inner { max-width: 560px; margin: 0 auto; display: flex; align-items: center; gap: 12px; }
+.back { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.16); color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 18px; flex-shrink: 0; }
+.hero h1 { font-size: 18px; font-weight: 700; }
+.hero p { font-size: 11px; opacity: .85; margin-top: 2px; letter-spacing: .3px; }
+.wrap { max-width: 560px; margin: -24px auto 0; padding: 0 12px; }
+.bar { background: #fff; border-radius: 14px; padding: 10px 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; box-shadow: 0 1px 6px rgba(42,26,22,.05); }
+.bar .meta { font-size: 12px; color: var(--muted); }
+.bar .meta b { color: var(--ink); font-size: 14px; }
+.links { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font-size: 12px; font-weight: 600; text-decoration: none; color: var(--red); background: var(--red-soft); border-radius: 20px; padding: 6px 11px; display: inline-flex; align-items: center; gap: 5px; border: none; cursor: pointer; font-family: inherit; }
+.chip svg { width: 14px; height: 14px; }
+.warn { background: #FFF4E5; color: #8A4B00; border-radius: 14px; padding: 10px 12px; font-size: 13px; margin-top: 10px; line-height: 1.45; }
+.card { background: #fff; border-radius: 16px; margin-top: 10px; box-shadow: 0 1px 6px rgba(42,26,22,.05); overflow: hidden; }
+.head { display: flex; align-items: center; gap: 10px; padding: 12px; cursor: pointer; }
+.ic { width: 36px; height: 36px; border-radius: 11px; background: var(--red-soft); color: var(--red); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.ic.done { background: #E8F5EE; color: var(--ok); }
+.hd { flex: 1; min-width: 0; }
+.nm { font-size: 14px; font-weight: 700; }
+.ds { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.ds .note { color: var(--red); font-weight: 600; }
+.cnt { font-size: 12px; font-weight: 700; color: var(--muted); }
+.body { display: none; padding: 0 12px 12px; }
+.card.open .body { display: block; }
+.site { background: var(--cream); border-radius: 12px; padding: 9px 11px; margin-top: 8px; }
+.site .st { font-size: 12px; font-weight: 700; margin-bottom: 4px; }
+.site .it { font-size: 12.5px; line-height: 1.55; display: flex; justify-content: space-between; gap: 10px; }
+.site .it span:last-child { font-weight: 700; white-space: nowrap; }
+.acts { display: flex; gap: 8px; margin-top: 10px; }
+.btn { flex: 1; border: none; border-radius: 12px; padding: 10px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: none; text-align: center; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.btn svg { width: 16px; height: 16px; }
+.btn.pri { background: var(--red); color: #fff; }
+.btn.sec { background: var(--red-soft); color: var(--red); }
+.btn.ok { background: #E8F5EE; color: var(--ok); }
+.foot { font-size: 12px; color: var(--muted); text-align: center; margin-top: 14px; line-height: 1.5; }
+.empty { text-align: center; color: var(--muted); font-size: 13px; padding: 40px 0; }
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 13px; padding: 9px 16px; border-radius: 20px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <a class="back" href="/admin" aria-label="Back">‹</a>
+    <div>
+      <h1>Order Plan · 本周开货单</h1>
+      <p>AUTO FORECAST · 自动预测，逐家复制发送</p>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="bar">
+    <div class="meta" id="meta">Loading · 加载中…</div>
+    <div class="links" id="links"></div>
+  </div>
+  <div id="warn"></div>
+  <div id="list"></div>
+  <div class="foot" id="foot"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="/assets/hdl-icons.js"></script>
+<script>
+const I = (n, s) => HDL_ICON(n, s || 16);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const toast = t => { const e = document.getElementById('toast'); e.textContent = t; e.classList.add('on'); setTimeout(() => e.classList.remove('on'), 1600); };
+
+function parse(md) {
+  const lines = md.split('\n'); const secs = []; let cur = null, inCode = false, footer = [], afterRule = false;
+  for (const raw of lines) {
+    const l = raw.replace(/\s+$/, '');
+    if (l.startsWith('```')) { inCode = !inCode; continue; }
+    if (inCode) { if (cur) cur.msg.push(l); continue; }
+    if (/^-{3,}$/.test(l.trim())) { afterRule = true; cur = null; continue; }
+    if (afterRule) { if (l.trim()) footer.push(l.trim()); continue; }
+    const h = l.match(/^##\s+(.*)$/);
+    if (h) { cur = { title: h[1], notes: [], msg: [] }; secs.push(cur); continue; }
+    const n = l.match(/^\*(.+)\*$/);
+    if (cur && n) cur.notes.push(n[1]);
+  }
+  return { secs, footer };
+}
+
+function sitesOf(msg) {
+  const out = []; let s = null;
+  for (const l of msg) {
+    if (/^- /.test(l)) {
+      if (!s) continue;
+      const m = l.slice(2).match(/^(.*) × (\d+(?:\.\d+)?\s*.*)$/);
+      s.items.push(m ? [m[1], m[2]] : [l.slice(2), '']);
+    } else if (l.includes(' · ') && /deliver|送货/.test(l)) { s = { name: l, items: [] }; out.push(s); }
+  }
+  return out;
+}
+
+async function load() {
+  const v = Date.now();
+  const [meta, md] = await Promise.all([
+    fetch('/data/order-plan.json?t=' + v, { cache: 'no-store' }).then(r => r.json()),
+    fetch('/data/order-plan.md?t=' + v, { cache: 'no-store' }).then(r => r.text())
+  ]);
+  const sentKey = 'op-sent-' + meta.date;
+  let sent = {}; try { sent = JSON.parse(localStorage.getItem(sentKey) || '{}'); } catch (e) {}
+  const save = () => { try { localStorage.setItem(sentKey, JSON.stringify(sent)); } catch (e) {} };
+
+  const { secs, footer } = parse(md);
+  const total = secs.reduce((a, s) => a + sitesOf(s.msg).reduce((b, x) => b + x.items.length, 0), 0);
+  document.getElementById('meta').innerHTML = `<b>${esc(meta.date)}</b> · ${secs.length} suppliers 家 · ${total} items 项<br>Generated 生成于 ${esc(meta.generated || '')}`;
+  document.getElementById('links').innerHTML =
+    (meta.folder ? `<a class="chip" href="${esc(meta.folder)}" target="_blank">${I('file', 14)}Folder 文件夹</a>` : '') +
+    (meta.doc ? `<a class="chip" href="${esc(meta.doc)}" target="_blank">${I('list', 14)}Doc 文档</a>` : '');
+  document.getElementById('warn').innerHTML = (meta.warnings || []).map(w => `<div class="warn">${esc(w)}</div>`).join('');
+  document.getElementById('foot').innerHTML = footer.map(esc).join('<br>');
+
+  const list = document.getElementById('list');
+  if (!secs.length) { list.innerHTML = '<div class="empty">No order this week · 本周没有开货单</div>'; return; }
+  const render = () => {
+    list.innerHTML = secs.map((s, i) => {
+      const sites = sitesOf(s.msg);
+      const n = sites.reduce((b, x) => b + x.items.length, 0);
+      const name = s.title.replace(/\s*—.*$/, '');
+      const fileKey = Object.keys(meta.files || {}).find(k => name.includes(k));
+      const done = !!sent[name];
+      return `<div class="card" data-i="${i}">
+        <div class="head">
+          <div class="ic ${done ? 'done' : ''}">${I(done ? 'check' : 'truck', 19)}</div>
+          <div class="hd"><div class="nm">${esc(name)}</div>
+            <div class="ds">${done ? 'Sent 已发送' : 'To send 待发送'}${s.notes.length ? ' · <span class="note">' + esc(s.notes.join(' ')) + '</span>' : ''}${fileKey ? ' · Excel' : ''}</div></div>
+          <div class="cnt">${n} 项</div>
+        </div>
+        <div class="body">
+          ${sites.map(x => `<div class="site"><div class="st">${esc(x.name)}</div>${x.items.map(it => `<div class="it"><span>${esc(it[0])}</span><span>${esc(it[1])}</span></div>`).join('')}</div>`).join('')}
+          <div class="acts">
+            <button class="btn pri" data-copy="${i}">${I('clipboard')}Copy 复制消息</button>
+            ${fileKey ? `<a class="btn sec" href="${esc(meta.files[fileKey])}" target="_blank">${I('file')}Excel</a>` : ''}
+            <button class="btn ${done ? 'ok' : 'sec'}" data-sent="${i}">${I('check')}${done ? 'Sent 已发' : 'Mark sent 标记已发'}</button>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  };
+  render();
+  list.addEventListener('click', async e => {
+    const c = e.target.closest('[data-copy]'), m = e.target.closest('[data-sent]'), h = e.target.closest('.head');
+    if (c) {
+      const s = secs[+c.dataset.copy];
+      const txt = s.msg.join('\n').trim();
+      try { await navigator.clipboard.writeText(txt); toast('Copied 已复制'); }
+      catch (err) { const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Copied 已复制'); }
+    } else if (m) {
+      const i = +m.dataset.sent, name = secs[i].title.replace(/\s*—.*$/, '');
+      sent[name] = !sent[name]; save(); render();
+      list.querySelector(`.card[data-i="${i}"]`).classList.add('open');
+    } else if (h) h.parentElement.classList.toggle('open');
+  });
+}
+load().catch(() => { document.getElementById('meta').textContent = 'No order plan yet · 还没有开货单'; });
+</script>
+</body>
+</html>
