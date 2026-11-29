@@ -1,5 +1,7 @@
 # 供应商开货单 Supplier Orders · Sun 29 Nov 2026
 
+> 待核实 盘点没填、已按缺货开：SD PA 蟹肉棒 250g×40、三得利无糖乌龙茶 500ml×15、丸将爆浆牛丸 200g×30、丸将福州鱼丸 200g×30、元气森林白桃气泡水 330ml×24、冷冻藕片 350g×20、叮叮金汤酸菜鱼 ×30、土豆 20kg、奶香小馒头 300g×24、寿星公炼奶 397g×24、康师傅冰红茶 500ml×15、方形餐盒 500ml ×300、火锅年糕 450g×20、牛皮纸手提袋 ×250、番茄火锅底料 135g×100、碗 1000ml ×360、碗 1500ml ×140、竹笋 2.5kg×4、绿豆芽 4kg、花生芝麻酱 1kg×12、金针菇 200g×25、餐巾纸 ×6000、香源冻豆腐 300g×20、香辣蘸料 2.5kg×8、黑糖流心糕 300g×20；BC PA 蟹肉棒 250g×40、冷冻藕片 350g×20、剑蜀苕皮 140g×80、叮叮水煮鱼 ×30、叮叮金汤酸菜鱼 ×30、土豆 20kg、方形餐盒 500ml ×300、牛皮纸手提袋 ×250、猪肉白菜水饺 400g×25、白萝卜 15个、碗 1000ml ×360、豆腐鱼 500g×20、酱料杯 60ml ×1000、金针菇 200g×25、香源冻豆腐 300g×20、黄柠檬；BT PA 蟹肉棒 250g×40、三得利无糖乌龙茶 500ml×15、元气森林红豆薏米水 500ml×15、剑蜀苕皮 140g×80、叮叮金汤酸菜鱼 ×30、土豆 20kg、康乐响铃卷 180g×15、康师傅冰红茶 500ml×15、捞派滑牛 1.5kg、清油底料 400g×30、牛皮纸手提袋 ×250、王老吉凉茶 310ml×24、白萝卜 15个、绿豆芽 4kg、酱料杯 60ml ×1000、酸梅晶 1kg×10、金针菇 200g×25、香辣蘸料 2.5kg×8、骨肉相连 240g×20、鱼泉魔芋丝 380g×20
+
 > 提醒 BC 鱼泉魔芋丝 380g×20 盘点填了 10.5，像是按包数填的，已按 10.5÷20 = 0.5 箱计算，请员工以后按箱填
 > 提醒 BT 丸将爆浆牛丸 200g×30 盘点填了 60，像是按包数填的，已按 60÷30 = 2.0 箱计算，请员工以后按箱填
 > 提醒 BT 牛油火锅底料 480g×24 盘点填了 29，像是按包数填的，已按 29÷24 = 1.2 箱计算，请员工以后按箱填
@@ -60,28 +62,29 @@ Station 5 (CLD0527) · Brent Cross · delivery 送货 Wed 02 Dec
 
 ```
 
-## 好品 Hoping China — 7 项 
+## 好品 Hoping China — 8 项 
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
 您好，海底捞外卖站点开货如下，谢谢！
 
 Station 2 · Shoreditch · delivery 送货 Mon 30 Nov
-- Bean Sprouts 4kg / 绿豆芽 4kg × 11 Case 箱
-- Chinese Cabbage / 大白菜 × 8 Case 箱
+- Bak Choy 8kg / 上海青 8kg × 2 Case 箱（Wed 1 / Fri 1）
+- Bean Sprouts 4kg / 绿豆芽 4kg × 10 Case 箱（Mon 3 / Wed 3 / Fri 4）
+- Chinese Cabbage / 大白菜 × 8 Case 箱（Mon 1 / Wed 3 / Fri 4）
+- White Radish ×15 / 白萝卜 15个 × 2 Case 箱（Wed 1 / Fri 1）
 
 Station 6 · Battersea · delivery 送货 Mon 30 Nov
-- Bean Sprouts 4kg / 绿豆芽 4kg × 3 Case 箱
-- Chinese Cabbage / 大白菜 × 3 Case 箱
-- White Radish ×15 / 白萝卜 15个 × 1 Case 箱
+- Bean Sprouts 4kg / 绿豆芽 4kg × 3 Case 箱（Mon 1 / Thu 1 / Sat 1）
+- Chinese Cabbage / 大白菜 × 2 Case 箱（Thu 1 / Sat 1）
 
 Station 5 · Brent Cross · delivery 送货 Tue 01 Dec
-- Bean Sprouts 4kg / 绿豆芽 4kg × 1 Case 箱
-- Chinese Cabbage / 大白菜 × 3 Case 箱
+- Bean Sprouts 4kg / 绿豆芽 4kg × 2 Case 箱（Thu 1 / Sat 1）
+- Chinese Cabbage / 大白菜 × 4 Case 箱（Tue 1 / Thu 1 / Sat 2）
 
 ```
 
-## 熊猫 HPASIA — 12 项 
+## 熊猫 HPASIA — 13 项 
 
 ```
 Hi, this is HDL Kitchen (Haidilao delivery). Order below, thank you!
@@ -102,8 +105,9 @@ ID572 · Battersea · delivery 送货 Tue 01 Dec
 - Suntory Oolong Tea Sugar Free 500ml×15 / 三得利无糖乌龙茶 500ml×15 × 1 Case 箱
 
 ID573 · Brent Cross · delivery 送货 Tue 01 Dec
-- Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 2 Case 箱
-- Potato 20kg / 土豆 20kg × 1 Bag 袋
+- Enoki Mushrooms 200g×25 / 金针菇 200g×25 × 2 Case 箱（Tue 1 / Fri 1）
+- Jasmine Rice 20kg / 香米 20kg × 1 Bag 袋（Fri）
+- Potato 20kg / 土豆 20kg × 2 Bag 袋（Tue 1 / Fri 1）
 
 ```
 
