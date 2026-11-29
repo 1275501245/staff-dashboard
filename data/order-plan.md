@@ -23,6 +23,37 @@ CA02526 · Brent Cross · delivery 送货 Wed 02 Dec
 
 ```
 
+## 亿达行 Interlink Direct — 月度单 19 项 （附 Excel / Excel attached）
+
+```
+Hi, this is HDL Kitchen (Haidilao delivery). Monthly order below, thank you!
+您好，海底捞外卖站点本月开货如下，谢谢！
+
+Station 2 (CLD0524) · Shoreditch · delivery 送货 Wed 02 Dec
+- Hot Pot Sichuan Noodles (same as Nan Hotpot) / 火锅川粉（楠火锅同款） × 4 Case 箱
+- NH Mini Sausages 1kg×10 / NH 日式小香肠 1kg×10 × 2 Case 箱
+- Zhanglisheng Knife-Cut Noodles 400g×24 / 张力生刀削面 400g×24 × 2 Case 箱
+- PA Crab Sticks 250g×40 / PA 蟹肉棒 250g×40 × 4 Case 箱
+- Jinda Lamb Rolls 400g×18 / 金达羊肉卷 400g×18 × 2 Case 箱
+- Dried Yamakurage 1kg×10 / 贡菜 1kg×10 × 2 Case 箱
+- Salted Kelp Seedlings 10kg / 盐渍海带苗 10kg × 1 Case 箱
+- Genki Forest Peach Sparkling Water / 元气森林白桃气泡水 × 1 Case 箱
+
+Station 6 · Battersea · delivery 送货 Wed 02 Dec
+- Hot Pot Sichuan Noodles (same as Nan Hotpot) / 火锅川粉（楠火锅同款） × 2 Case 箱
+- Kangle Tofu Skin Roll 180g×15 / 康乐响铃卷 180g×15 × 1 Case 箱
+- Golden Tofu Skin 80g×18 / 黄金腐皮 80g×18 × 1 Case 箱
+- NH Mini Sausages 1kg×10 / NH 日式小香肠 1kg×10 × 2 Case 箱
+- NH Karaage Fried Chicken 1kg×10 / NH 唐扬炸鸡 1kg×10 × 1 Case 箱
+- Zhanglisheng Knife-Cut Noodles 400g×24 / 张力生刀削面 400g×24 × 1 Case 箱
+- PA Crab Sticks 250g×40 / PA 蟹肉棒 250g×40 × 3 Case 箱
+- CLS Filled Tofu 180g×40 / 张力生包浆豆腐 180g×40 × 1 Case 箱
+- Jinda Lamb Rolls 400g×18 / 金达羊肉卷 400g×18 × 1 Case 箱
+- Dried Yamakurage 1kg×10 / 贡菜 1kg×10 × 1 Case 箱
+- Salted Kelp Seedlings 10kg / 盐渍海带苗 10kg × 1 Case 箱
+
+```
+
 ## 好品 Hoping China — 9 项 
 
 ```
